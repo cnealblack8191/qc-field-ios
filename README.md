@@ -1,3 +1,6 @@
+> **This repository has moved.** As of 2026-12-06 all work continues in `ECI-Development/eXcheck-IOS-APP`
+> (https://github.com/ECI-Development/eXcheck-IOS-APP). Do not start new work, branches or pull requests here.
+
 # ECI Field QC — iOS
 
 The native iOS app for ECI field inspectors. Per project it offers two things:
